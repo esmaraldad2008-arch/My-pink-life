@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7e8ee">
+<meta name="description" content="My Pink Life — jouw persoonlijke planner, journal en glow-up companion.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>My Pink Life ♡</title>
+<style>
+:root{--pink:#f5e4eb;--pink2:#e9c7d4;--rose:#b87590;--deep:#805267;--cream:#fffafc;--ink:#57424b;--muted:#987d88;--line:#f0dfe6;--shadow:0 12px 35px #9b64731a}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#fff9fb,#f8edf1 55%,#fff9fb);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer}
+header{max-width:1050px;margin:auto;padding:22px 20px 10px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:Georgia,serif;font-size:clamp(25px,5vw,36px);font-style:italic;color:var(--deep);letter-spacing:-1px}.sub{font-size:11px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+.wrap{max-width:1050px;margin:auto;padding:10px 20px 45px}
+.hero{background:linear-gradient(120deg,#f3dfe7,#fff5f8);border:1px solid #efdce4;border-radius:26px;padding:25px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:after{content:"♡";position:absolute;right:24px;top:-30px;font:160px Georgia;color:#ffffff70}
+h1,h2,h3,p{margin-top:0}h1{font:italic 34px Georgia;color:var(--deep);margin-bottom:5px}h2{font:italic 25px Georgia;color:var(--deep);margin-bottom:12px}h3{font-size:16px;color:var(--deep);margin-bottom:8px}
+.small{font-size:12px;color:var(--muted)}.quote{background:#fff9fb;border:1px solid #f1dfe6;border-radius:17px;padding:15px;margin-top:18px;color:var(--deep);font:italic 18px Georgia;max-width:680px}
+.nav{display:flex;gap:8px;overflow:auto;padding:15px 0 18px;scrollbar-width:none}.nav button{white-space:nowrap;border:1px solid var(--line);background:#fff9fb;color:var(--deep);border-radius:999px;padding:10px 15px}.nav button.active{background:var(--rose);border-color:var(--rose);color:white}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#fffdfd;border:1px solid var(--line);border-radius:21px;padding:18px;box-shadow:var(--shadow);min-width:0}.wide{grid-column:1/-1}
+.stat{font:28px Georgia;color:var(--rose)}.muted{color:var(--muted)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 5px}input,textarea,select{width:100%;border:1px solid var(--line);background:#fffafd;border-radius:12px;padding:11px;color:var(--ink);outline:none}textarea{min-height:100px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--rose)}
+.btn{border:0;border-radius:999px;padding:10px 16px;background:var(--rose);color:white;font-weight:600}.btn.secondary{background:#f5e7ed;color:var(--deep)}.btn.ghost{background:white;border:1px solid var(--line);color:var(--deep)}
+.check{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #f6edf1}.check:last-child{border:0}.check input{width:18px;height:18px;accent-color:var(--rose)}
+.progress{height:10px;background:#f3e5eb;border-radius:99px;overflow:hidden}.progress span{height:100%;display:block;background:linear-gradient(90deg,#d99bb2,#b87590);border-radius:99px}
+.pill{display:inline-block;background:#f8edf1;color:var(--deep);border-radius:99px;padding:4px 9px;font-size:11px;margin:2px}
+.hidden{display:none!important}.mission{background:#fbf0f4;border-radius:18px;padding:17px}.mission .emoji{font-size:35px}.money{font:30px Georgia;color:var(--rose)}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}.photo-grid img{width:100%;height:130px;object-fit:cover;border-radius:13px;border:1px solid var(--line)}
+footer{text-align:center;color:#b18b9b;font-size:12px;padding:30px 0 0}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.wrap{padding:8px 13px 35px}header{padding:18px 14px 8px}.hero{padding:21px}.nav button{padding:9px 13px}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">my pink life ♡</div><div class="sub">your personal reset journey</div></div><div style="font-size:28px">🎀</div></header>
+<main class="wrap">
+<section class="hero">
+  <div class="sub">a little life · a lot of growth</div>
+  <h1>Hello, lovely!</h1>
+  <div>Een nieuw hoofdstuk, op jouw tempo. Kleine stappen tellen ook.</div>
+  <div class="quote" id="quote">You don't have to be perfect to make progress. ♡</div>
+</section>
+<nav class="nav" aria-label="Hoofdnavigatie">
+<button class="active" data-page="home">🏠 Home</button><button data-page="habits">🌸 Habits</button><button data-page="missions">🎀 Missions</button><button data-page="growth">🦋 Groei</button><button data-page="finance">💶 Financiën</button><button data-page="planner">🗓️ Planner</button><button data-page="diary">📔 Dagboek</button><button data-page="memories">📸 Memories</button>
+</nav>
+<section id="home" class="page">
+<div class="grid">
+ <article class="card"><div class="small">HABITS TODAY</div><div class="stat" id="habitCount">0/6</div><div class="progress"><span id="habitBar" style="width:0%"></span></div></article>
+ <article class="card"><div class="small">TODAY'S LITTLE MISSION</div><div class="stat" id="missionStatus">Not yet ♡</div><div class="small">Elke dag een klein avontuur.</div></article>
+ <article class="card wide"><h2>Today's gentle checklist</h2><div id="homeHabits"></div><button class="btn secondary" onclick="showPage('habits')">Bekijk al mijn habits</button></article>
+ <article class="card"><h3>How are you feeling?</h3><div class="row" id="moods"><button class="btn ghost" data-mood="🥰">🥰</button><button class="btn ghost" data-mood="😊">😊</button><button class="btn ghost" data-mood="😐">😐</button><button class="btn ghost" data-mood="🥺">🥺</button><button class="btn ghost" data-mood="😴">😴</button></div><p class="small" id="moodSaved">Je gevoel mag er zijn.</p></article>
+ <article class="card"><h3>Sunday reset ♡</h3><p class="small">Een klein moment om je week rustig voor te bereiden.</p><div class="check"><input type="checkbox"> Agenda bekijken</div><div class="check"><input type="checkbox"> School & stage voorbereiden</div><div class="check"><input type="checkbox"> Kamer opruimen</div><div class="check"><input type="checkbox"> Money date</div></article>
+</div></section>
+<section id="habits" class="page hidden"><div class="card"><h2>My daily habits 🌸</h2><p class="small">Vink af wat vandaag lukt. Je kunt klein beginnen.</p><div id="habitList"></div><label>Eigen habit toevoegen</label><div class="row"><input id="newHabit" placeholder="Bijvoorbeeld: 10 minuten lezen"><button class="btn" onclick="addHabit()">Toevoegen</button></div><p class="small">Je habits worden per dag bijgehouden op dit apparaat.</p></div></section>
+<section id="missions" class="page hidden"><div class="card"><h2>Daily little adventures 🎀</h2><div class="mission"><div class="emoji" id="missionEmoji">🧁</div><span class="pill" id="missionCategory">Creativity</span><h2 id="missionTitle">Bake something sweet</h2><p id="missionDesc">Bak vandaag iets lekkers en maak er een gezellig moment van.</p><div class="small" id="missionMeta">45 minuten · €0–€5</div><div class="check"><input type="checkbox" id="missionCheck"> I completed my mission!</div></div><div class="row" style="margin-top:14px"><button class="btn" onclick="newMission()">Andere opdracht ✨</button><button class="btn secondary" onclick="showPage('memories')">Bewaar een herinnering</button></div><p class="small">De opdrachten wisselen dagelijks. Je kunt ook zelf een andere kiezen.</p></div></section>
+<section id="growth" class="page hidden"><div class="grid"><article class="card wide"><h2>My personal growth 🦋</h2><label>Waar ben je trots op?</label><textarea id="proud" placeholder="Ook kleine overwinningen tellen..."></textarea><label>Wat wil je leren of verbeteren?</label><textarea id="improve" placeholder="Ik wil groeien in..."></textarea><label>Drie dingen waar je dankbaar voor bent</label><textarea id="grateful" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea><button class="btn" onclick="saveGrowth()">Bewaar mijn reflectie</button><span class="small" id="growthSaved"></span></article><article class="card"><h3>Mijn 2027 intentions</h3><div class="check"><input type="checkbox"> Meer vertrouwen op mezelf</div><div class="check"><input type="checkbox"> Financieel zelfstandiger worden</div><div class="check"><input type="checkbox"> Nieuwe herinneringen maken</div><div class="check"><input type="checkbox"> Spaans leren</div><div class="check"><input type="checkbox"> Stappen zetten richting mijn dromen</div></article></div></section>
+<section id="finance" class="page hidden"><div class="grid"><article class="card wide"><h2>My money diary 💶</h2><p class="small">Vul je inkomsten en uitgaven zelf in. Je gegevens blijven op dit apparaat.</p><div class="grid"><div><label>Inkomsten deze maand (€)</label><input id="income" type="number" min="0" step=".01" placeholder="0"></div><div><label>Uitgaven deze maand (€)</label><input id="expense" type="number" min="0" step=".01" placeholder="0"></div></div><div class="money" id="balance">€ 0,00</div><div class="small">Over na je opgegeven uitgaven</div><button class="btn" onclick="saveFinance()">Bewaar overzicht</button><span class="small" id="financeSaved"></span></article><article class="card"><h3>My savings goal 🐷</h3><label>Hoeveel heb je gespaard? (€)</label><input id="saved" type="number" min="0" step=".01" placeholder="0"><label>Mijn spaardoel (€)</label><input id="goal" type="number" min="1" step=".01" value="1000"><div class="progress"><span id="savingBar" style="width:0%"></span></div><p class="small" id="savingText">0% van je spaardoel</p><button class="btn secondary" onclick="saveFinance()">Bewaar spaardoel</button></article><article class="card"><h3>Money notes</h3><label>Waar wil je deze maand op letten?</label><textarea id="moneyNotes" placeholder="Bijvoorbeeld: minder impulsaankopen..."></textarea><button class="btn secondary" onclick="saveFinance()">Bewaar notitie</button></article></div></section>
+<section id="planner" class="page hidden"><div class="card"><h2>My organized life 🗓️</h2><label>Datum</label><input id="planDate" type="date"><label>Mijn belangrijkste taken</label><textarea id="planTasks" placeholder="School, stage, afspraken, boodschappen..."></textarea><label>Notities voor later</label><textarea id="planNotes" placeholder="Ideeën en herinneringen..."></textarea><button class="btn" onclick="savePlanner()">Bewaar planning</button><p class="small" id="plannerSaved"></p></div></section>
+<section id="diary" class="page hidden"><div class="card"><h2>Dear diary... 📔</h2><label>Datum</label><input id="diaryDate" type="date"><label>Hoe was je dag?</label><textarea id="diaryText" style="min-height:190px" placeholder="Vandaag voelde ik me..."></textarea><label>Een klein hoogtepunt</label><input id="diaryHighlight" placeholder="Mijn favoriete moment..."><button class="btn" onclick="saveDiary()">Bewaar dagboek</button><p class="small" id="diarySaved"></p></div></section>
+<section id="memories" class="page hidden"><div class="card"><h2>My memory book 📸</h2><p class="small">Kies foto's vanaf je apparaat. Ze worden lokaal in deze browser bewaard.</p><input id="photoInput" type="file" accept="image/*" multiple><label>Bijschrift</label><input id="photoCaption" placeholder="Little moments, big memories..."><button class="btn" onclick="savePhotos()">Voeg foto's toe</button><div class="photo-grid" id="photoGrid" style="margin-top:16px"></div><p class="small">Tip: maak regelmatig een back-up van je gegevens. Wis je browsergegevens niet zomaar.</p></div></section>
+<footer>made with love ♡ · my pink life</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), today=()=>new Date().toISOString().slice(0,10), key=(name)=>'mpl_'+name;
+const quotes=["You don't have to be perfect to make progress. ♡","Small steps every day add up to big changes.","You deserve a life that feels good on the inside.","Be proud of how far you've come.","Make room for things that make your heart happy.","You are allowed to grow at your own pace."];
+$('quote').textContent=quotes[Math.floor(Date.now()/86400000)%quotes.length];
+const defaultHabits=["Drink genoeg water","Make my bed","Skincare","Bewegen of naar buiten","Iets leren of lezen","Een moment voor mezelf"];
+let habits=JSON.parse(localStorage.getItem(key('habits'))||'null')||defaultHabits;
+function dayData(){return JSON.parse(localStorage.getItem(key('day_'+today()))||'{}')}
+function saveDay(d){localStorage.setItem(key('day_'+today()),JSON.stringify(d))}
+function renderHabits(){let d=dayData();d.checks=d.checks||[];const list=habits.map((h,i)=>`<div class="check"><input type="checkbox" data-h="${i}" ${d.checks[i]?'checked':''}><span>${escapeHtml(h)}</span></div>`).join('');$('habitList').innerHTML=list;$('homeHabits').innerHTML=list;document.querySelectorAll('[data-h]').forEach(c=>c.addEventListener('change',e=>{let x=dayData();x.checks=x.checks||[];x.checks[+e.target.dataset.h]=e.target.checked;saveDay(x);updateCounts();}));updateCounts()}
+function updateCounts(){let d=dayData(),n=(d.checks||[]).filter(Boolean).length;$('habitCount').textContent=n+'/'+habits.length;$('habitBar').style.width=(n/Math.max(1,habits.length)*100)+'%';$('missionStatus').textContent=d.mission?'Completed ♡':'Not yet ♡';$('missionCheck').checked=!!d.mission}
+function addHabit(){let v=$('newHabit').value.trim();if(!v)return;habits.push(v);localStorage.setItem(key('habits'),JSON.stringify(habits));$('newHabit').value='';renderHabits()}
+function showPage(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('hidden',x.id!==p));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===p));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+const missions=[['🧁','Creativity','Bake something sweet','Bak vandaag muffins, koekjes of een cake. Maak er een gezellig moment van.','45 minuten · €0–€5'],['☕','Little joys','Have a coffee date','Haal een koffietje of maak thuis iets lekkers en geniet bewust van je pauze.','30 minuten · Gratis of €1–€6'],['🧺','Organization','Declutter one drawer','Kies één lade of plank en maak die rustig netjes.','20 minuten · Gratis'],['💌','Personal growth','Write a letter to yourself','Schrijf een brief aan je toekomstige zelf over je dromen en wensen.','15 minuten · Gratis'],['🎬','Selfcare','Plan a cozy movie night','Kies een film, maak iets lekkers en geniet van een avond zonder haast.','2 uur · Gratis'],['📚','Learning','Learn five Spanish words','Leer vijf nieuwe Spaanse woorden en gebruik ze in zinnen.','15 minuten · Gratis'],['🌳','Adventure','Take a new walking route','Wandel ergens waar je nog niet eerder bent geweest.','30 minuten · Gratis'],['💕','Connection','Send a kind message','Stuur iemand een lief berichtje of bedankje.','5 minuten · Gratis']];
+let missionIndex=Math.floor(Date.now()/86400000)%missions.length;
+function renderMission(){let m=missions[missionIndex];$('missionEmoji').textContent=m[0];$('missionCategory').textContent=m[1];$('missionTitle').textContent=m[2];$('missionDesc').textContent=m[3];$('missionMeta').textContent=m[4];$('missionCheck').checked=!!dayData().mission}
+function newMission(){missionIndex=(missionIndex+1)%missions.length;renderMission()}
+$('missionCheck').addEventListener('change',e=>{let d=dayData();d.mission=e.target.checked;saveDay(d);updateCounts()});
+document.querySelectorAll('[data-mood]').forEach(b=>b.addEventListener('click',()=>{let d=dayData();d.mood=b.dataset.mood;saveDay(d);$('moodSaved').textContent='Je mood is opgeslagen: '+d.mood+' ♡'}));
+function saveGrowth(){['proud','improve','grateful'].forEach(id=>localStorage.setItem(key(id),$(id).value));$('growthSaved').textContent=' Opgeslagen ♡'}
+['proud','improve','grateful'].forEach(id=>$(id).value=localStorage.getItem(key(id))||'');
+function saveFinance(){['income','expense','saved','goal','moneyNotes'].forEach(id=>localStorage.setItem(key(id),$(id).value));updateFinance();$('financeSaved').textContent=' Opgeslagen ♡'}
+function updateFinance(){let income=+(localStorage.getItem(key('income'))||0),expense=+(localStorage.getItem(key('expense'))||0),saved=+(localStorage.getItem(key('saved'))||0),goal=+(localStorage.getItem(key('goal'))||1000);$('balance').textContent=(income-expense).toLocaleString('nl-NL',{style:'currency',currency:'EUR'});let p=Math.min(100,goal>0?saved/goal*100:0);$('savingBar').style.width=p+'%';$('savingText').textContent=Math.round(p)+'% van je spaardoel'}
+['income','expense','saved','goal','moneyNotes'].forEach(id=>$(id).value=localStorage.getItem(key(id))||(id==='goal'?'1000':''));
+function savePlanner(){['planDate','planTasks','planNotes'].forEach(id=>localStorage.setItem(key(id),$(id).value));$('plannerSaved').textContent='Planning bewaard ♡'}
+$('planDate').value=today();$('diaryDate').value=today();
+function saveDiary(){let entry={date:$('diaryDate').value,text:$('diaryText').value,highlight:$('diaryHighlight').value};let all=JSON.parse(localStorage.getItem(key('diary'))||'[]');all=all.filter(x=>x.date!==entry.date);all.push(entry);localStorage.setItem(key('diary'),JSON.stringify(all));$('diarySaved').textContent='Je dagboek is bewaard ♡'}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function savePhotos(){let files=[...$('photoInput').files];if(!files.length){alert('Kies eerst een foto.');return}let caption=$('photoCaption').value;let all=JSON.parse(localStorage.getItem(key('photos'))||'[]');let pending=files.length;files.forEach(f=>{let r=new FileReader();r.onload=()=>{all.push({src:r.result,caption,date:today()});if(!--pending){localStorage.setItem(key('photos'),JSON.stringify(all));renderPhotos();$('photoInput').value=''}};r.readAsDataURL(f)})}
+function renderPhotos(){let all=JSON.parse(localStorage.getItem(key('photos'))||'[]');$('photoGrid').innerHTML=all.map(x=>`<div><img src="${x.src}" alt="Herinnering"><div class="small">${escapeHtml(x.caption||x.date)}</div></div>`).join('')}
+renderHabits();renderMission();updateFinance();renderPhotos();updateCounts();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
